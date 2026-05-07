@@ -13,3 +13,5 @@ shipping_cost = round(shipping_cost, 2)
 ## Display the result
 print(f"Shipping Cost: {shipping_cost} USD")
 
+ # Here is a new update by alrlabajo
+
