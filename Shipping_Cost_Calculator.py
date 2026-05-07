@@ -7,6 +7,9 @@ rate = float(input("Enter the shipping rate per kilogram: "))
 ## Calculate shipping cost
 shipping_cost = weight * rate
 
+## Round the shipping cost to 2 decimal places
+shipping_cost = round(shipping_cost, 2)
+
 ## Display the result
 print(f"Shipping Cost: {shipping_cost} USD")
 
